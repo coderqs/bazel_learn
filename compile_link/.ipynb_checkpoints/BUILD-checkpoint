@@ -1,0 +1,12 @@
+load("//compile_link:compile.bzl", "compile")
+
+compile(
+    name = "compile",
+    srcs = [
+        "src/main.cpp",
+        "src/my_func.cpp",
+    ],
+    hdrs = [
+        "src/my_func.h"
+    ],
+)
